@@ -44,7 +44,9 @@
     ".next-smscheck/types/**/*.ts",
     ".next-smscheck/dev/types/**/*.ts",
     ".next-sms/types/**/*.ts",
-    ".next-sms/dev/types/**/*.ts"
+    ".next-sms/dev/types/**/*.ts",
+    ".next-video/types/**/*.ts",
+    ".next-video/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules"

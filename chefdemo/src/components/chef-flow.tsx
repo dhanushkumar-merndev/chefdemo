@@ -305,7 +305,7 @@ function Login({
     <section className="login-screen">
       <div className="login-form-area">
         <div className="login-box">
-          <Brand subtitle="Chef Login" />
+          <Brand subtitle="Chef / Caterer Login" />
           <h2>{signup ? "Create your account" : "Welcome back"}</h2>
           <p>
             {repo.isDemo
@@ -1717,7 +1717,7 @@ export default function ChefFlow({
     <>
       <div className="app">
         <aside className="sidebar">
-          <Brand subtitle="Chef Login" />
+          <Brand subtitle="Chef / Caterer Login" />
           <div className="nav-label">MAIN MENU</div>
           {(manager ? [{ id: "analytics", label: "Business overview", icon: BarChart3 }, { ...nav[1], label: "Manage bookings" }, { ...nav[2], label: "Service revenue" }, nav[4]] as const : nav.slice(0, 5)).map((n) => (
             <button

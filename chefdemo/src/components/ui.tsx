@@ -6,7 +6,7 @@ import { ServiceArea } from "@/lib/domain";
 import { supportedRegions } from "@/lib/service-areas";
 import { LocationSearch } from "./location-search";
 
-export function Brand({ subtitle = "Chef Login" }: { subtitle?: string }) {
+export function Brand({ subtitle = "Chef / Caterer Login" }: { subtitle?: string }) {
   return (
     <div className="brand">
       <Image
