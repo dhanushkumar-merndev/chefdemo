@@ -11,10 +11,10 @@ export function Brand({ subtitle = "Chef / Caterer Login" }: { subtitle?: string
     <div className="brand">
       <Image
         className="brand-logo"
-        src="/khana-banao-logo.png"
-        alt="Khana Banao"
-        width={1260}
-        height={427}
+        src="/chefpy-logo.png"
+        alt="Chefpy"
+        width={983}
+        height={963}
         priority
       />
       <small>{subtitle}</small>
