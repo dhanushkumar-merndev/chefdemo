@@ -1196,7 +1196,7 @@ function ProfilePage({
           <h2>{user.name}</h2>
           <p>
             {user.role === "chef" ? chefTypeLabel(user.chef_type) : user.role} ·{" "}
-            {user.cuisine || "Khana Banao team"}
+            {user.cuisine || "Chefpy team"}
           </p>
           <div className="verified-block">{contactOf(user)}</div>
         </article>
@@ -1628,7 +1628,7 @@ export default function ChefFlow({
     return (
       <div className="loading-screen">
         <ChefHat size={35} />
-        <h2>Couldn’t load Khana Banao</h2>
+        <h2>Couldn’t load Chefpy</h2>
         <p className="error-text">{error}</p>
         <button className="accept btn" onClick={reload}>
           Try again
@@ -1662,7 +1662,7 @@ export default function ChefFlow({
         </button>
       </div>
     );
-  if (user.approval_status && user.approval_status !== "approved") return <div className="loading-screen"><ChefHat size={36}/><h2>{user.approval_status === "pending" ? "Waiting for admin approval" : "Registration not approved"}</h2><p>{user.approval_status === "pending" ? "Your registration is saved. An administrator must approve your account before you can access Khana Banao." : "Please contact your administrator to review your registration."}</p><p>{contactOf(user)}</p><button className="accept btn" disabled={busy} onClick={() => run(async () => {}, "Approval status refreshed")}>Check approval status</button><button className="outline-btn" disabled={busy} onClick={() => run(repo.logout, "Signed out")}>Sign out</button>{toastElement}</div>;
+  if (user.approval_status && user.approval_status !== "approved") return <div className="loading-screen"><ChefHat size={36}/><h2>{user.approval_status === "pending" ? "Waiting for admin approval" : "Registration not approved"}</h2><p>{user.approval_status === "pending" ? "Your registration is saved. An administrator must approve your account before you can access Chefpy." : "Please contact your administrator to review your registration."}</p><p>{contactOf(user)}</p><button className="accept btn" disabled={busy} onClick={() => run(async () => {}, "Approval status refreshed")}>Check approval status</button><button className="outline-btn" disabled={busy} onClick={() => run(repo.logout, "Signed out")}>Sign out</button>{toastElement}</div>;
   // chef_type is undefined until the bidding migration is applied.
   if (user.role === "chef" && (!user.location || user.chef_type === ""))
     return (
@@ -1793,7 +1793,7 @@ export default function ChefFlow({
               <div>
                 {user.name}
                 <span>
-                  {user.role} · {repo.isDemo ? "Demo workspace" : "Khana Banao"}
+                  {user.role} · {repo.isDemo ? "Demo workspace" : "Chefpy"}
                 </span>
               </div>
             </div>
@@ -1810,7 +1810,7 @@ export default function ChefFlow({
         <main className="main">
           <header className="topbar">
             <div className="crumb">
-              Khana Banao /{" "}
+              Chefpy /{" "}
               <b>
                 {[...nav, ...adminNav, ...marketNav].find((n) => n.id === shownPage)?.label ||
                   "Calendar"}
@@ -2286,7 +2286,7 @@ export default function ChefFlow({
             </>
           )}
           <footer className="workspace-footer">
-            <span>Khana Banao · Made for memorable meals</span>
+            <span>Chefpy · Made for memorable meals</span>
             <LocationAttribution />
             <span>All service timings in IST</span>
           </footer>

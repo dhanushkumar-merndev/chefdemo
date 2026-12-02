@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Khana Banao",
-    short_name: "Khana Banao",
+    name: "Chefpy",
+    short_name: "Chefpy",
     description:
       "Manage chef services, attendance, menus and kitchen updates.",
     start_url: "/",
